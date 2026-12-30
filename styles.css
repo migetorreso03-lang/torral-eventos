@@ -1704,3 +1704,17 @@ button {
     padding-right: 4rem;
   }
 }
+
+
+/* Pago, preguntas frecuentes y WhatsApp siempre visible */
+.payment-note { margin: 1.25rem auto 0; max-width: 60ch; padding: 0.9rem 1.2rem; background-color: var(--gold-pale); border: 1px solid var(--gold-hairline-strong); border-radius: var(--radius-md); color: var(--charcoal); font-size: 0.98rem; line-height: 1.6; text-align: center; }
+.payment-note strong { color: var(--gold-dark); }
+.faq-section { padding: clamp(4.5rem, 8vw, 7rem) 0; background-color: var(--cream); border-top: 1px solid var(--gold-hairline); }
+.faq-list { max-width: 820px; margin: 0 auto; border-top: 1px solid var(--gold-hairline-strong); }
+.faq-item { border-bottom: 1px solid var(--gold-hairline-strong); padding: 1.15rem 0.25rem; }
+.faq-item summary { cursor: pointer; font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; color: var(--charcoal); list-style-position: outside; }
+.faq-item summary:hover { color: var(--gold-dark); }
+.faq-item p { margin: 0.65rem 0 0.25rem; color: var(--ink-muted); line-height: 1.7; }
+.faq-item a { color: var(--whatsapp); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.floating-wa { position: fixed; right: 1.35rem; bottom: 1.35rem; z-index: 90; opacity: 1 !important; transform: none !important; pointer-events: auto !important; }
+.floating-wa:hover { transform: translateY(-2px) !important; }
